@@ -6,11 +6,11 @@ This documentation is part of the iCanLoadJS Performance Testing Module for cond
 
 **Contributing**
 
-If you'd like to contribute to the development of iCanLoadJS, please see our [Contribution Guidelines](https://github.com/yourusername/yourrepository/blob/main/CONTRIBUTING.md).
+If you'd like to contribute to the development of iCanLoadJS, please see our [Contribution Guidelines](https://github.com/modalqa/icanloadjs/blob/main/CONTRIBUTING.md).
 
 **License**
 
-This project is licensed under the [MIT License](https://github.com/yourusername/yourrepository/blob/main/LICENSE).
+This project is licensed under the [MIT License](https://github.com/modalqa/icanloadjs/blob/main/LICENSE).
 
 **Maintainer**
 
