@@ -42,4 +42,4 @@ node test.js
 If the installation is successful, you should see the message "iCanLoadJS module is installed successfully!" in the console.
 
 ## Next Steps
-Now that you have successfully installed the iCanLoadJS module, you can proceed to [Usage](https://chat.openai.com/link-to-usage-section) to learn how to use the module for performance testing.
+Now that you have successfully installed the iCanLoadJS module, you can proceed to [Usage](Usage) to learn how to use the module for performance testing.
