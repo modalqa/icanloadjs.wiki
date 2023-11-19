@@ -6,11 +6,11 @@ The iCanLoadJS Performance Testing Module is a Node.js module designed for condu
 
 ## Table of Contents
 
-* [Installation](https://chat.openai.com/#installation)
-* [Usage](https://chat.openai.com/#usage)
-* [Examples](https://chat.openai.com/#examples)
-* [Metrics](https://chat.openai.com/#metrics)
-* [Thresholds](https://chat.openai.com/#thresholds)
+* [Installation](Installation)
+* [Usage](Usage)
+* [Examples](Examples)
+* [Metrics](Metrics)
+* [Thresholds](Thresholds)
 
 ## Installation
 
