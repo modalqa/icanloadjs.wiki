@@ -63,6 +63,48 @@ icanloadjs.runIcan(url, 'GET', numRequests, numVirtualUsers, thresholds);
 
 Feel free to explore and modify these examples based on your specific testing scenarios and requirements.
 
+## Basic Auth
+```javascript
+//Contoh Basic Auth
+const icanloadjs = require('icanloadjs');
+
+// Contoh URL yang akan diuji
+const urlToTest = 'https://fakestoreapi.com/auth/login';
+const method = 'POST';
+
+// Menjalankan uji kinerja dengan otentikasi dasar
+const numRequests = 1;
+const numVirtualUsers = 2;
+
+const auth = {
+  type: 'basic',
+  username: 'mor_2314',
+  password: '83r5^_',
+};
+
+icanloadjs.runIcan(urlToTest, method, numRequests, numVirtualUsers, auth);
+```
+
+## Sleep
+
+```javascript
+const icanloadjs = require('icanloadjs');
+const { sleepIcan } = require('icanloadjs');
+
+const urlToTest = 'https://jsonplaceholder.typicode.com/posts';
+const method = 'GET';
+const numRequests = 10;
+sleepIcan(50000); // Sleep for 5 seconds
+const numVirtualUsers = 10;
+const thresholds = {
+    maxFailedChecks: 2,
+    http_req_failed: 0.01, // 1% failure rate
+    http_req_duration: 200, // 95% of requests below 200ms
+    // ... other thresholds
+  };
+
+icanloadjs.runIcan(urlToTest, method, numRequests, numVirtualUsers, thresholds);
+```
 ## Next Steps
 
 After exploring these examples, you can delve deeper into the [Metrics](Metrics) and [Thresholds](Thresholds) sections to understand the metrics provided by the module and how to set thresholds for your tests.
