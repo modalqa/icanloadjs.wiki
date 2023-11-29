@@ -105,6 +105,68 @@ const thresholds = {
 
 icanloadjs.runIcan(urlToTest, method, numRequests, numVirtualUsers, thresholds);
 ```
+
+## Peak Load
+
+```javascript
+const icanloadjs = require('icanloadjs');
+
+const urlToTest = 'https://fakestoreapi.com/products';
+const method = 'GET';
+const numRequests = 1000;
+const numVirtualUsers = 100;
+const thresholds = {
+  maxFailedChecks: 5,
+  http_req_failed: 0.02, // 2% failure rate allowed
+  http_req_duration: 500, // 95% of requests below 500ms
+  // ... other thresholds
+};
+
+const targetArrivalRate = 20; // Simulate a peak traffic scenario (20 requests per second)
+
+icanloadjs.runIcanWithArrivalRate(urlToTest, method, numRequests,numVirtualUsers, targetArrivalRate, thresholds);
+```
+## Daily Traffic
+
+```javascript
+const icanloadjs = require('icanloadjs');
+
+const urlToTest = 'https://fakestoreapi.com/products';
+const method = 'GET';
+const numRequests = 500;
+const numVirtualUsers = 50;
+const thresholds = {
+  maxFailedChecks: 2,
+  http_req_failed: 0.01, // 1% failure rate allowed
+  http_req_duration: 300, // 95% of requests below 300ms
+  // ... other thresholds
+};
+
+const targetArrivalRate = 2; // Simulate normal daily traffic (2 requests per second)
+
+icanloadjs.runIcanWithArrivalRate(urlToTest, method, numRequests, numVirtualUsers, targetArrivalRate, thresholds);
+```
+
+## System Scalability
+
+```javascript
+const icanloadjs = require('icanloadjs');
+
+const urlToTest = 'https://fakestoreapi.com/products';
+const method = 'GET';
+const numRequests = 10;
+const numVirtualUsers = 20;
+const thresholds = {
+  maxFailedChecks: 10,
+  http_req_failed: 0.03, // 3% failure rate allowed
+  http_req_duration: 10, // 95% of requests below 800ms
+  // ... other thresholds
+};
+
+const targetArrivalRate = 30; // Simulate fluctuating traffic for scalability testing (30 requests per second)
+
+icanloadjs.runIcanWithArrivalRate(urlToTest, method, numRequests, targetArrivalRate, thresholds, numVirtualUsers);
+```
 ## Next Steps
 
 After exploring these examples, you can delve deeper into the [Metrics](Metrics) and [Thresholds](Thresholds) sections to understand the metrics provided by the module and how to set thresholds for your tests.
